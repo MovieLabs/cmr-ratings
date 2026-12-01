@@ -67,7 +67,9 @@
 * Greece Film
   * Deprecated K-13 and k-17.
 * Greece ESR
-  * Added system for tv ratings in Greece.  Based on information from 2017 book on Greek Media Law.
+  * Added system for tv ratings in Greece.
+* Turkey AI
+  * Fixed Reason icons pointing to wrong image.
 
 ### V2.25
 * Egypt

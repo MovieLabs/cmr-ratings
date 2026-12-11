@@ -57,7 +57,7 @@
   * added from paramount database.  Unverified
   * Spoke with Swiss film commision. They believe CH_FILM should be the standard going forward. Decideded not to add this system to database.
 
-### V2.25.1
+### V2.26
 * Brazil DJCTQ
   * Added 6 rating
 * Korea KMRB 
@@ -73,7 +73,7 @@
 
 ### V2.25
 * Egypt
-  * Added 10 rating
+  * Added 8+ rating
 
 ### V2.5.2
 * Italy MBACT

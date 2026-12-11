@@ -62,6 +62,7 @@
   * Added 6 rating
 * Korea KMRB 
   * Added reason descriptions back in. they got stripped in 2.5
+  * Fixed Korean label and definition for the 19+ rating
 * Italy MBACT
   * Added reason descriptions back in. they got stripped in 2.5.2
 * Greece Film

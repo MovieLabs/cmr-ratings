@@ -57,10 +57,24 @@
   * added from paramount database.  Unverified
   * Spoke with Swiss film commision. They believe CH_FILM should be the standard going forward. Decideded not to add this system to database.
 
+### V2.26
+* Brazil DJCTQ
+  * Added 6 rating
+* Korea KMRB 
+  * Added reason descriptions back in. they got stripped in 2.5
+  * Fixed Korean label and definition for the 19+ rating
+* Italy MBACT
+  * Added reason descriptions back in. they got stripped in 2.5.2
+* Greece Film
+  * Deprecated K-13 and k-17.
+* Greece ESR
+  * Added system for tv ratings in Greece.
+* Turkey AI
+  * Fixed Reason icons pointing to wrong image.
 
 ### V2.25
 * Egypt
-  * Added 10 rating
+  * Added 8+ rating
 
 ### V2.5.2
 * Italy MBACT

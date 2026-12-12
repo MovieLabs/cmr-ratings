@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdcr:RatingSystem xmlns:mdcr="http://www.movielabs.com/schema/mdcr/v1.1" xmlns:md="http://www.movielabs.com/schema/md/v2.1/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.movielabs.com/schema/mdcr/v1.1 http://www.movielabs.com/schema/mdcr/v1.1/mdcr-v1.1.xsd" lastSave="2021-12-02T20:48:35">
+<mdcr:RatingSystem xmlns:mdcr="http://www.movielabs.com/schema/mdcr/v1.1" xmlns:md="http://www.movielabs.com/schema/md/v2.1/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.movielabs.com/schema/mdcr/v1.1 http://www.movielabs.com/schema/mdcr/v1.1/mdcr-v1.1.xsd" lastSave="2026-12-01T16:37:39">
   <mdcr:RatingSystemID version="1">
     <mdcr:Region>
       <md:country>TR</md:country>
@@ -20,26 +20,9 @@
   <mdcr:URI>http://www.movielabs.com/md/ratings/TR/AI/1</mdcr:URI>
   <mdcr:RatingsOrg organizationID="Akilli Isaretler">
     <md:DisplayName>Akilli Isaretler</md:DisplayName>
-    <mdcr:URL>https://www.rtukisaretler.gov.tr/AIsaretlerPublic/home</mdcr:URL>
+    <mdcr:URL>https://www.rtukisaretler.gov.tr/home?</mdcr:URL>
     <mdcr:OrgType>Gov</mdcr:OrgType>
   </mdcr:RatingsOrg>
-  <mdcr:Rating>
-    <mdcr:Value ordinal="0">GA</mdcr:Value>
-    <mdcr:URI>http://www.movielabs.com/md/ratings/TR/AI/1/GA</mdcr:URI>
-    <mdcr:LinkToLogo>./imageCache/TR_AI_GA.gif</mdcr:LinkToLogo>
-    <mdcr:MinRecAge>0</mdcr:MinRecAge>
-    <mdcr:MinAge>0</mdcr:MinAge>
-    <mdcr:MinAgeSupervised>0</mdcr:MinAgeSupervised>
-    <mdcr:HPCApplicable>true</mdcr:HPCApplicable>
-    <mdcr:Descriptor language="EN">
-      <mdcr:Label>General Audience</mdcr:Label>
-      <mdcr:Definition />
-    </mdcr:Descriptor>
-    <mdcr:Descriptor language="TR">
-      <mdcr:Label>Genel İzleyici Kitlesi</mdcr:Label>
-      <mdcr:Definition />
-    </mdcr:Descriptor>
-  </mdcr:Rating>
   <mdcr:Rating>
     <mdcr:Value ordinal="0">7+</mdcr:Value>
     <mdcr:URI>http://www.movielabs.com/md/ratings/TR/AI/1/7+</mdcr:URI>
@@ -91,6 +74,23 @@
       <mdcr:Definition />
     </mdcr:Descriptor>
   </mdcr:Rating>
+  <mdcr:Rating>
+    <mdcr:Value ordinal="0">GA</mdcr:Value>
+    <mdcr:URI>http://www.movielabs.com/md/ratings/TR/AI/1/GA</mdcr:URI>
+    <mdcr:LinkToLogo>./imageCache/TR_AI_GA.gif</mdcr:LinkToLogo>
+    <mdcr:MinRecAge>0</mdcr:MinRecAge>
+    <mdcr:MinAge>0</mdcr:MinAge>
+    <mdcr:MinAgeSupervised>0</mdcr:MinAgeSupervised>
+    <mdcr:HPCApplicable>true</mdcr:HPCApplicable>
+    <mdcr:Descriptor language="EN">
+      <mdcr:Label>General Audience</mdcr:Label>
+      <mdcr:Definition />
+    </mdcr:Descriptor>
+    <mdcr:Descriptor language="TR">
+      <mdcr:Label>Genel İzleyici Kitlesi</mdcr:Label>
+      <mdcr:Definition />
+    </mdcr:Descriptor>
+  </mdcr:Rating>
   <mdcr:Reason language="en" reasonID="V">
     <mdcr:Label />
     <mdcr:Definition>Violence</mdcr:Definition>
@@ -99,11 +99,11 @@
   <mdcr:Reason language="en" reasonID="S">
     <mdcr:Label />
     <mdcr:Definition>Sexuality</mdcr:Definition>
-    <mdcr:LinkToLogo>./imageCache/TR_AI_V.gif</mdcr:LinkToLogo>
+    <mdcr:LinkToLogo>./imageCache/TR_AI_S.gif</mdcr:LinkToLogo>
   </mdcr:Reason>
   <mdcr:Reason language="en" reasonID="N">
     <mdcr:Label />
     <mdcr:Definition>Negative Examples</mdcr:Definition>
-    <mdcr:LinkToLogo>./imageCache/TR_AI_V.gif</mdcr:LinkToLogo>
+    <mdcr:LinkToLogo>./imageCache/TR_AI_N.gif</mdcr:LinkToLogo>
   </mdcr:Reason>
 </mdcr:RatingSystem>
